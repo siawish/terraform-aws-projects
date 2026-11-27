@@ -1,4 +1,4 @@
-﻿resource "aws_iam_user" "admin_user" {
+resource "aws_iam_user" "admin_user" {
   name = var.iam_username
 
   tags = {

@@ -1,4 +1,4 @@
-﻿output "user_arn" {
+output "user_arn" {
   description = "The ARN assigned by AWS to this user"
   value       = aws_iam_user.admin_user.arn
 }
